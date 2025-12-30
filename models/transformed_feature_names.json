@@ -1,0 +1,20 @@
+[
+  "num__screen_size",
+  "num__rear_camera_mp",
+  "num__front_camera_mp",
+  "num__internal_memory",
+  "num__ram",
+  "num__battery",
+  "num__weight",
+  "num__device_age_years",
+  "num__days_used",
+  "num__4g",
+  "num__5g",
+  "num__normalized_new_price",
+  "num__internal_memory_log",
+  "num__battery_log",
+  "num__weight_log",
+  "num__rear_camera_mp_log",
+  "num__front_camera_mp_log",
+  "cat__device_brand_group_Other"
+]

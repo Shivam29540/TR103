@@ -1,0 +1,20 @@
+[
+  "screen_size",
+  "rear_camera_mp",
+  "front_camera_mp",
+  "internal_memory",
+  "ram",
+  "battery",
+  "weight",
+  "device_age_years",
+  "days_used",
+  "4g",
+  "5g",
+  "normalized_new_price",
+  "internal_memory_log",
+  "battery_log",
+  "weight_log",
+  "rear_camera_mp_log",
+  "front_camera_mp_log",
+  "device_brand_group"
+]
